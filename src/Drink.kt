@@ -1,0 +1,5 @@
+interface Drink {
+
+    fun drinkSale()
+
+}
